@@ -5,7 +5,6 @@
 **Raymond Gabriel** "we" built the **Markdown To PDF** mobile application as a Free app. This page is used to inform visitors regarding our policies with the collection, use, and disclosure of Personal Information if anyone decided to use our Service.
 
 ## Information Collection and Use
-[Choose the option that fits your app:]
 While Markdown To PDF does not directly collect personal data on our own servers, the app uses third-party services that may collect information used to identify you (such as crash logs, device identifiers, or purchase receipts). Links to the privacy policies of third-party service providers used by the app:
   * [Google Play Services](https://www.google.com/policies/privacy/)
   * [Google Play Billing](https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&ldt=privacynotice)
